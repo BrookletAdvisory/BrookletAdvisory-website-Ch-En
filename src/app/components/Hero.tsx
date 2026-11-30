@@ -87,7 +87,7 @@ export function Hero() {
             }}
           >
             {lang === "zh" ? (
-              <span dangerouslySetInnerHTML={{ __html: h.line1 }} />
+              <span dangerouslySetInnerHTML={{ __html: h.line1 }} style={{ letterSpacing: "0.32em", marginRight: "-0.32em", display: "inline-block" }} />
             ) : (
               <>
                 Brooklet <span style={{ color: "#7DBFA4", fontWeight: 500 }}>Advisory,</span>

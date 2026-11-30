@@ -213,7 +213,7 @@ const en = {
     subtitle:
       "Whether you have a specific compliance challenge or simply want to explore how Brooklet can support your business, we'd love to hear from you.",
     info: [
-      { label: "Office", detail: "Level 20, One IFC\nCentral, Hong Kong" },
+      { label: "Office", detail: "Room B, 23/F, Euro Trade Centre, 13-14 Connaught Road Central, Central, Hong Kong" },
       { label: "Email", detail: "info@brookletadvisory.com" },
       { label: "Phone", detail: "+852 9240 9588" },
     ],
@@ -294,7 +294,7 @@ const zh: typeof en = {
 
   hero: {
     label: "合规咨询",
-    line1: "<span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet <span style=\"color: #7DBFA4; font-weight: 500\">Advisory,</span></span>",
+    line1: "初源<span style=\"color: #7DBFA4\">咨询</span>",
     line2: "清晰由此<span style=\"color: #7DBFA4; font-weight: 500\">开始</span>",
     accent: "此",
     tagline: "一家立足香港的专业监管与合规咨询机构，协助金融机构应对发牌、管理持续性合规义务，并从容面对监管审查。",
@@ -303,10 +303,10 @@ const zh: typeof en = {
   },
 
   about: {
-    label: "关于 <span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet Advisory</span>",
+    label: "关于初源咨询",
     h2line1: "专业监管合规咨询，",
     h2line2: "商业务实为先。",
-    p1: "<span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet Advisory</span> 是一家专业合规咨询公司，为客户提供香港监管事务方面的专业指导。公司由资深业内人士创立，团队成员曾任职于全球顶级投资银行、经纪行、资产管理公司及香港交易所，兼具深厚的法律与合规专业背景。",
+    p1: "初源咨询是一家专业合规咨询公司，为客户提供香港监管事务方面的专业指导。公司由资深业内人士创立，团队成员曾任职于全球顶级投资银行、经纪行、资产管理公司及香港交易所，兼具深厚的法律与合规专业背景。",
     p2: "我们以务实的方式协助客户申请牌照、履行持续合规义务，并从容地应对监管审查，提供兼顾合规与商业效益的解决方案。",
     stats: [
       { value: "140+", label: "机构客户" },
@@ -383,7 +383,7 @@ const zh: typeof en = {
   whyUs: {
     label: "我们的优势",
     h2: "为何选择",
-    h2accent: " <span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet</span>？",
+    h2accent: "初源？",
     body: "我们相信合规应是业务的助力，而非障碍。我们的优势建立于务实精神、丰富经验、高度可靠性及对地区市场的深刻理解，而不仅仅是规则知识。",
     statLabel: "亚洲各地受服务\n金融机构数目",
     edges: [
@@ -443,7 +443,7 @@ const zh: typeof en = {
         bio: [
           "Ben 是一位法律与合规专业人士，拥有超过 12 年的从业经验，其工作足迹遍布新加坡、香港、中国内地和澳门等多个司法管辖区。他的职业生涯专注于为资产管理公司、券商及创新金融科技平台设计并实施合规框架。",
           "Ben 曾任港交所 (HKEX) 执法人员，负责对券商进行现场检查，对监管机构如何评估交易及结算规则的合规情况拥有第一手实践经验。",
-          "在联合创立 Brooklet Advisory 之前，Ben 担任滴灌通集团的合规事务主管 (MIC)，负责从零搭建另类基金业务的合规框架，并建立滴灌通（澳门）金融资产交易所的反洗钱及反恐怖融资（AML/CFT）体系。",
+          "在联合创立初源咨询之前，Ben 担任滴灌通集团的合规事务主管 (MIC)，负责从零搭建另类基金业务的合规框架，并建立滴灌通（澳门）金融资产交易所的反洗钱及反恐怖融资（AML/CFT）体系。",
           "Ben 为特许金融分析师 (CFA)，持有香港大学法学硕士 (中国法) 学位，能流利使用英语和普通话。",
         ],
       },
@@ -470,8 +470,8 @@ const zh: typeof en = {
         expertise: ["监管研究", "资本市场合规", "法律文件撰写"],
         languages: "英语 · 粤语 · 普通话",
         bio: [
-          "Joyce 是一名具备法律背景的合规专业人士，在香港资本市场、监管研究及跨境法律事务方面拥有相关经验。她现于 Brooklet Advisory 协助客户开展监管合规、牌照申请及合规体系建设相关工作。",
-          "加入 Brooklet Advisory 前，Joyce 曾参与香港资本市场项目，协助开展法律尽职调查、监管文件准备及上市及企业事务相关的合规审阅工作。她亦曾于香港及中国内地律师事务所参与商业交易、监管研究及法律文件处理工作，积累跨境法律事务经验。此外，Joyce 曾参加联合国日内瓦沉浸式项目（United Nations Immersion Programme），参与围绕共识建立及可持续发展目标的国际谈判模拟，进一步提升其沟通及协调能力。",
+          "Joyce 是一名具备法律背景的合规专业人士，在香港资本市场、监管研究及跨境法律事务方面拥有相关经验。她现于初源咨询协助客户开展监管合规、牌照申请及合规体系建设相关工作。",
+          "加入初源咨询前，Joyce 曾参与香港资本市场项目，协助开展法律尽职调查、监管文件准备及上市及企业事务相关的合规审阅工作。她亦曾于香港及中国内地律师事务所参与商业交易、监管研究及法律文件处理工作，积累跨境法律事务经验。此外，Joyce 曾参加联合国日内瓦沉浸式项目（United Nations Immersion Programme），参与围绕共识建立及可持续发展目标的国际谈判模拟，进一步提升其沟通及协调能力。",
           "Joyce 持有香港城市大学法学硕士学位，能流利使用英语、粤语及普通话。",
         ],
       },
@@ -482,9 +482,9 @@ const zh: typeof en = {
     label: "联系我们",
     h2: "开始对话",
     subtitle:
-      "无论您面临特定的合规挑战，还是希望探索 <span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet Advisory</span> 如何支持您的业务发展，我们期待与您交流。",
+      "无论您面临特定的合规挑战，还是希望探索初源咨询如何支持您的业务发展，我们期待与您交流。",
     info: [
-      { label: "办公室", detail: "香港中环国际金融中心一期20楼" },
+      { label: "办公室", detail: "香港中環干諾道中13–14號歐陸貿易中心23樓B室" },
       { label: "电邮", detail: "info@brookletadvisory.com" },
       { label: "电话", detail: "+852 9240 9588" },
     ],
@@ -539,9 +539,9 @@ const zh: typeof en = {
       "合规培训",
       "并购支持",
     ],
-    copyright: "© 2025 <span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet Advisory</span> 版权所有。",
+    copyright: "© 2025 初源咨询 版权所有。",
     disclaimer:
-      "<span style=\"font-family: 'Candara', sans-serif; font-language-override: normal\">Brooklet Advisory</span> 并非律师事务所或税务顾问。所有信息仅供一般参考，不构成法律或税务意见。",
+      "初源咨询 并非律师事务所或税务顾问。所有信息仅供一般参考，不构成法律或税务意见。",
     privacyPolicy: "隐私政策",
     termsOfUse: "使用条款",
   },

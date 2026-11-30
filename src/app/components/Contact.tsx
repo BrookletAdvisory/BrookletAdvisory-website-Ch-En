@@ -187,34 +187,52 @@ export function Contact() {
               </p>
               <div style={{ height: "1px", background: "rgba(90,158,132,0.2)" }} className="mb-3" />
               <div className="flex items-center gap-[8px] sm:gap-[12px] whitespace-nowrap">
-                <span
-                  lang="en"
-                  style={{
-                    fontFamily: "'Candara', sans-serif",
-                    fontLanguageOverride: "normal",
-                    fontWeight: 700,
-                    fontSize: "20px",
-                    letterSpacing: "0.1em",
-                    color: "#ffffff",
-                    lineHeight: 1,
-                  }}
-                >
-                  BROOKLET
-                </span>
-                <span
-                  lang="en"
-                  style={{
-                    fontFamily: "'Candara', sans-serif",
-                    fontLanguageOverride: "normal",
-                    fontWeight: 700,
-                    fontSize: "20px",
-                    letterSpacing: "0.1em",
-                    color: "#7DBFA4",
-                    lineHeight: 1,
-                  }}
-                >
-                  ADVISORY
-                </span>
+                {lang === "zh" ? (
+                  <span
+                    style={{
+                      fontFamily: "'Noto Serif SC', 'Candara', serif",
+                      fontWeight: 700,
+                      fontSize: "20px",
+                      letterSpacing: "0.02em",
+                      color: "#ffffff",
+                      lineHeight: 1,
+                    }}
+                  >
+                    初源<span style={{ color: "#7DBFA4" }}>咨询</span>
+                  </span>
+                ) : (
+                  <>
+                    <span
+                      lang="en"
+                      style={{
+                        fontFamily: "'Candara', sans-serif",
+                        fontLanguageOverride: "normal",
+                        fontWeight: 700,
+                        fontSize: "20px",
+                        letterSpacing: "0.1em",
+                        color: "#ffffff",
+                        lineHeight: 1,
+                      }}
+                    >
+                      BROOKLET
+                    </span>
+                    <span
+                      lang="en"
+                      style={{
+                        fontFamily: "'Candara', sans-serif",
+                        fontLanguageOverride: "normal",
+                        fontWeight: 700,
+                        fontSize: "20px",
+                        letterSpacing: "0.1em",
+                        color: "#7DBFA4",
+                        lineHeight: 1,
+                      }}
+                    >
+                      ADVISORY
+                    </span>
+
+                  </>
+                )}
               </div>
             </div>
           </div>

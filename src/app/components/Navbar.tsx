@@ -1,3 +1,4 @@
+import { BrandLogo } from "./BrandLogo";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "../LanguageContext";
@@ -106,44 +107,10 @@ export function Navbar() {
           }}
           className="flex items-center gap-3 group"
         >
-          <div className="relative w-8 h-8" />
-          <div
-            className="flex flex-col items-start gap-0.5 whitespace-nowrap"
-          >
-            <span
-              lang="en"
-              style={{
-                fontFamily:
-                  "Candara, 'Trebuchet MS', Arial, sans-serif",
-                fontLanguageOverride: "normal",
-                fontWeight: 700,
-                fontSize: "20px",
-                letterSpacing: "0.1em",
-                color: "#FFFFFF",
-                lineHeight: 1,
-              }}
-            >
-              BROOKLET
-            </span>
-            <span
-              lang="en"
-              style={{
-                fontFamily:
-                  "Candara, 'Trebuchet MS', Arial, sans-serif",
-                fontLanguageOverride: "normal",
-                fontWeight: 700,
-                fontSize: "20px",
-                letterSpacing: "0.1em",
-                color: "#7DBFA4",
-                lineHeight: 1,
-              }}
-            >
-              ADVISORY
-            </span>
-          </div>
+          <BrandLogo />
         </a>
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden xl:flex items-center gap-8">
           {navLinks.map((link) => (
             <button
               key={link.href}
@@ -169,7 +136,7 @@ export function Navbar() {
         </nav>
 
         {/* Mobile right side: lang toggle + hamburger */}
-        <div className="md:hidden flex items-center gap-3">
+        <div className="xl:hidden flex items-center gap-3">
           <LangToggle lang={lang} setLang={setLang} />
           <button
             className="text-white p-2"
@@ -183,7 +150,7 @@ export function Navbar() {
       {/* Mobile Menu */}
       {menuOpen && (
         <div
-          className="md:hidden px-6 pb-6 pt-2"
+          className="xl:hidden px-6 pb-6 pt-2"
           style={{ background: "rgba(30, 52, 40, 0.99)" }}
         >
           {navLinks.map((link) => (

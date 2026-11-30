@@ -1,3 +1,4 @@
+import { BrandLogo } from "./BrandLogo";
 import { useLanguage } from "../LanguageContext";
 
 const FOOTER_BG = "#13201A";
@@ -39,20 +40,7 @@ export function Footer() {
 
           {/* Brand column */}
           <div className="md:col-span-2">
-            <div 
-              className="flex flex-col items-start gap-0.5 whitespace-nowrap mb-6" 
-            >
-              <span
-                lang="en"
-                className="text-white text-[20px] leading-none"
-                style={{ fontFamily: "Candara, 'Segoe UI', Arial, sans-serif", fontLanguageOverride: "normal", letterSpacing: "0.1em", fontWeight: 700 }}
-              >BROOKLET</span>
-              <span
-                lang="en"
-                className="text-[20px] leading-none"
-                style={{ fontFamily: "Candara, 'Segoe UI', Arial, sans-serif", fontLanguageOverride: "normal", letterSpacing: "0.1em", color: "#7DBFA4", fontWeight: 700 }}
-              >ADVISORY</span>
-            </div>
+            <div className="mb-6"><BrandLogo /></div>
             <p
               className="mb-6 max-w-xs"
               style={{
@@ -70,7 +58,7 @@ export function Footer() {
                 fontSize: "13px",
               }}
             >
-              {lang === "zh" ? "香港中环国际金融中心一期20楼" : "Level 20, One IFC · Central, Hong Kong"}
+              {lang === "zh" ? "香港中環干諾道中13–14號歐陸貿易中心23樓B室" : "Room B, 23/F, Euro Trade Centre, 13-14 Connaught Road Central, Central, Hong Kong"}
             </div>
           </div>
 
