@@ -58,7 +58,7 @@ export function Footer() {
                 fontSize: "13px",
               }}
             >
-              {lang === "zh" ? "香港中環干諾道中13–14號歐陸貿易中心23樓B室" : "Room B, 23/F, Euro Trade Centre, 13-14 Connaught Road Central, Central, Hong Kong"}
+              {lang === "zh" ? "香港中环干诺道中13–14号欧陆贸易中心23楼B室" : "Room B, 23/F, Euro Trade Centre, 13-14 Connaught Road Central, Central, Hong Kong"}
             </div>
           </div>
 

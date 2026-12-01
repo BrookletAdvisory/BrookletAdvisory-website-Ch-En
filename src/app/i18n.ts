@@ -484,7 +484,7 @@ const zh: typeof en = {
     subtitle:
       "无论您面临特定的合规挑战，还是希望探索初源咨询如何支持您的业务发展，我们期待与您交流。",
     info: [
-      { label: "办公室", detail: "香港中環干諾道中13–14號歐陸貿易中心23樓B室" },
+      { label: "办公室", detail: "香港中环干诺道中13–14号欧陆贸易中心23楼B室" },
       { label: "电邮", detail: "info@brookletadvisory.com" },
       { label: "电话", detail: "+852 9240 9588" },
     ],
